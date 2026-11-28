@@ -1,6 +1,6 @@
 # مكتبة utildeep للغة APL
 
-كلمات عربية للغة APL تلف aiosignal, attr, attr.converters, attr.exceptions, attr.setters, attr.validators, attrs, attrs.converters, attrs.exceptions, attrs.setters, attrs.validators, charset_normalizer, charset_normalizer.api, charset_normalizer.cd, charset_normalizer.cli, charset_normalizer.constant, charset_normalizer.legacy, charset_normalizer.md, charset_normalizer.models, charset_normalizer.utils, dateutil.easter, dateutil.parser, dateutil.parser.isoparser, dateutil.relativedelta, dateutil.rrule, dateutil.tz, dateutil.tz.tz, dateutil.utils, dateutil.zoneinfo, dateutil.zoneinfo.rebuild, distro, distro.distro, dotenv.cli, dotenv.main, dotenv.parser, dotenv.variables, jiter, jiter.jiter, multidict, propcache, propcache.api, psutil, pytz, pytz.exceptions, pytz.lazy, pytz.reference, pytz.tzfile, pytz.tzinfo, watchfiles, watchfiles.cli, watchfiles.filters, watchfiles.main, watchfiles.run, watchfiles.version, zipp, zipp.compat.overlay, zipp.compat.py310, zipp.compat.py313, zipp.glob.
+كلمات عربية للغة APL تلف aiosignal, attr, attrs, charset_normalizer, dateutil, distro, dotenv, jiter, multidict, propcache, psutil, pytz, watchfiles, zipp.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها aiosignal، attr، attr.converters، attr.exceptions، attr.setters، attr.validators، attrs، attrs.converters، attrs.exceptions، attrs.setters، attrs.validators، charset_normalizer، charset_normalizer.api، charset_normalizer.cd، charset_normalizer.cli، charset_normalizer.constant، charset_normalizer.legacy، charset_normalizer.md، charset_normalizer.models، charset_normalizer.utils، dateutil.easter، dateutil.parser، dateutil.parser.isoparser، dateutil.relativedelta، dateutil.rrule، dateutil.tz، dateutil.tz.tz، dateutil.utils، dateutil.zoneinfo، dateutil.zoneinfo.rebuild، distro، distro.distro، dotenv.cli، dotenv.main، dotenv.parser، dotenv.variables، jiter، jiter.jiter، multidict، propcache، propcache.api، psutil، pytz، pytz.exceptions، pytz.lazy، pytz.reference، pytz.tzfile، pytz.tzinfo، watchfiles، watchfiles.cli، watchfiles.filters، watchfiles.main، watchfiles.run، watchfiles.version، zipp، zipp.compat.overlay، zipp.compat.py310، zipp.compat.py313، zipp.glob، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها aiosignal، attr، attrs، charset_normalizer، dateutil، distro، dotenv، jiter، multidict، propcache، psutil، pytz، watchfiles، zipp، فلازم تكون متسطبة:
 
 ```
-pip install aiosignal attr attr.converters attr.exceptions attr.setters attr.validators attrs attrs.converters attrs.exceptions attrs.setters attrs.validators charset_normalizer charset_normalizer.api charset_normalizer.cd charset_normalizer.cli charset_normalizer.constant charset_normalizer.legacy charset_normalizer.md charset_normalizer.models charset_normalizer.utils dateutil.easter dateutil.parser dateutil.parser.isoparser dateutil.relativedelta dateutil.rrule dateutil.tz dateutil.tz.tz dateutil.utils dateutil.zoneinfo dateutil.zoneinfo.rebuild distro distro.distro dotenv.cli dotenv.main dotenv.parser dotenv.variables jiter jiter.jiter multidict propcache propcache.api psutil pytz pytz.exceptions pytz.lazy pytz.reference pytz.tzfile pytz.tzinfo watchfiles watchfiles.cli watchfiles.filters watchfiles.main watchfiles.run watchfiles.version zipp zipp.compat.overlay zipp.compat.py310 zipp.compat.py313 zipp.glob
+pip install aiosignal attrs charset_normalizer python-dateutil distro python-dotenv jiter multidict propcache psutil pytz watchfiles zipp
 ```
 
 ## الكلمات اللي بتضيفها
@@ -370,4 +370,4 @@ pip install aiosignal attr attr.converters attr.exceptions attr.setters attr.val
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي aiosignal، attr، attr.converters، attr.exceptions، attr.setters، attr.validators، attrs، attrs.converters، attrs.exceptions، attrs.setters، attrs.validators، charset_normalizer، charset_normalizer.api، charset_normalizer.cd، charset_normalizer.cli، charset_normalizer.constant، charset_normalizer.legacy، charset_normalizer.md، charset_normalizer.models، charset_normalizer.utils، dateutil.easter، dateutil.parser، dateutil.parser.isoparser، dateutil.relativedelta، dateutil.rrule، dateutil.tz، dateutil.tz.tz، dateutil.utils، dateutil.zoneinfo، dateutil.zoneinfo.rebuild، distro، distro.distro، dotenv.cli، dotenv.main، dotenv.parser، dotenv.variables، jiter، jiter.jiter، multidict، propcache، propcache.api، psutil، pytz، pytz.exceptions، pytz.lazy، pytz.reference، pytz.tzfile، pytz.tzinfo، watchfiles، watchfiles.cli، watchfiles.filters، watchfiles.main، watchfiles.run، watchfiles.version، zipp، zipp.compat.overlay، zipp.compat.py310، zipp.compat.py313، zipp.glob، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي aiosignal، attr، attrs، charset_normalizer، dateutil، distro، dotenv، jiter، multidict، propcache، psutil، pytz، watchfiles، zipp، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
