@@ -123,8 +123,6 @@ pip install aiosignal attrs charset_normalizer python-dateutil distro python-dot
 | `أدوات_ووقت_أدوات_utcoffset` | `pytz.tzfile.datetime.utcoffset` | دالة |
 | `أدوات_ووقت_وتكتيميتوبلي_3` | `pytz.tzfile.datetime.utctimetuple` | دالة |
 | `أدوات_ووقت_وتكفرومتيميستامب_3` | `pytz.tzfile.datetime.utcfromtimestamp` | دالة |
-| `أدوات_يسوبارسير` | `dateutil.parser.isoparser.isoparser` | دالة |
-| `أدوات_يسوبارسير_أدوات_isoparse` | `dateutil.parser.isoparser.isoparser.isoparse` | دالة |
 | `أعلى_وييرد_كلمة_إضافة` | `charset_normalizer.md.SuperWeirdWordPlugin` | دالة |
 | `أعلى_وييرد_كلمة_إضافة_الضبط` | `charset_normalizer.md.SuperWeirdWordPlugin.reset` | دالة |
 | `أعلى_وييرد_كلمة_إضافة_غذّ_معلومة` | `charset_normalizer.md.SuperWeirdWordPlugin.feed_info` | دالة |
