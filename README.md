@@ -1,3 +1,5 @@
+Last updated: 2026-11-30
+
 # مكتبة utildeep للغة APL
 
 كلمات عربية للغة APL تلف aiosignal, attr, attrs, charset_normalizer, dateutil, distro, dotenv, jiter, multidict, propcache, psutil, pytz, watchfiles, zipp.
